@@ -1,9 +1,11 @@
-n = int(input("Enter number: "))
-sum = 0
+a = int(input("Enter first number: "))
+b = int(input("Enter second number: "))
 
-while n > 0:
-    digit = n % 10
-    sum = sum + digit
-    n = n // 10
+print("Addition:", a+b)
+print("Subtraction:", a-b)
+print("Multiplication:", a*b)
 
-print(sum)  
+if b != 0:
+    print("Division:", a/b)
+else:
+    print("Cannot divide by zero")
