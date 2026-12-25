@@ -1,11 +1,11 @@
-a = int(input("Enter first number: "))
-b = int(input("Enter second number: "))
+n = int(input("Enter number: "))
+total = 0
 
-print("Addition:", a+b)
-print("Subtraction:", a-b)
-print("Multiplication:", a*b)
+for i in range(1, n):
+    if n % i == 0:
+        total = total + i
 
-if b != 0:
-    print("Division:", a/b)
+if n > 0 and total == n:
+    print("Perfect Number")
 else:
-    print("Cannot divide by zero")
+    print("Not Perfect Number")

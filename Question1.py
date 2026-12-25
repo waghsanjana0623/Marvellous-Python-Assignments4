@@ -1,6 +1,5 @@
-character = input("Enter character: ")
+length = float(input("Enter length: "))
+width = float(input("Enter width: "))
 
-if character.lower() in "AEIOU":
-    print("Vowel")
-else:
-    print("Consonant")
+area = length * width
+print("Area:", area)

@@ -1,4 +1,10 @@
-n = int(input("Enter number: "))
+marks = int(input("Enter marks: "))
 
-for i in range(n, 0, -1):
-    print(i, end=" ")
+if marks >= 75:
+    print("Distinction")
+elif marks >= 60:
+    print("First Class")
+elif marks >= 50:
+    print("Second Class")
+else:
+    print("Fail")
